@@ -50,10 +50,6 @@ body{
     text-align: center;
     margin-top: 0px;
     padding: 20px;
-    background-color: #aaaaaa;
-    border-bottom: 5px solid rgb(105, 105, 105);
-    box-shadow: 0 5px 15px rgba(0,0,0,.2);
-
 }
 
 .titulo h1{
